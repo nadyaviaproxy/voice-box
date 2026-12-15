@@ -9,6 +9,7 @@
       "modernui": 1
     },
     "classnamespace": "box",
+    "description": "Plays a selected fragment from the live recording buffer.",
     "rect": [
       80,
       80,
