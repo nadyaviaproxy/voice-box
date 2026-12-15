@@ -1,4 +1,4 @@
-# Voice Box
+# Voice Box controller and Max interface
 
 ## Physical controller
 
