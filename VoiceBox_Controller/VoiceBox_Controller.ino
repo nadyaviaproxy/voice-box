@@ -100,7 +100,7 @@ void sendSensorFrame() {
   uint16_t x = 0, y = 0, z1 = 0, z2 = 0;
   const bool touched = screenFound && readPanelTouch(x, y, z1, z2);
 
-  // The field order matches [route S B] and [unpack] in Max.
+  // Max unpacks S frames as blend, radius, panel present, touch, X, Y, Z1, Z2.
   Serial.print('S');
   sendField(blend);
   sendField(radius);
