@@ -4,6 +4,8 @@
 Nadezhda Khalid, IDMT 2026  
 Sample bank tuned to A4 = 432 Hz
 
+**[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)** · Includes the patch, seven vocal samples and the GTSinger model.
+
 When I live code, I usually choose and edit recordings of my voice before a set. I made Voice Box so I could improvise the singing too. I can sing a phrase, pick out a vowel with my fingertip and play it as a rhythm whilst I sing the next line.
 
 ![Voice Box with its clear acrylic enclosure, resistive touch panel, two SoftPot strips and key switches](docs/finished-box-overview.jpg)
@@ -18,14 +20,14 @@ I can blend the fragments with a neural reconstruction of the same sounds or bri
 
 This version uses Max 9 on macOS and the Core ML build of the neural model. The [neural_tilde installation notes](https://github.com/jasper-zheng/neural_tilde) specify macOS 15 or later for Core ML.
 
-1. Download or clone the repository. If you downloaded a ZIP, extract it first. Keep all three Max patches, `vbs432-analysis.js` and the `Samples` folder together.
-2. Install [Max 9](https://cycling74.com/products/max-9), [FluCoMa](https://learn.flucoma.org/), [Data Knot](https://github.com/rconstanzo/data-knot), [Ableton DSP for Max](https://docs.cycling74.com/userguide/abl/) and [neural_tilde](https://github.com/jasper-zheng/neural_tilde/releases). Restart Max after installing the packages.
-3. Open [Shuoyang Zheng’s model collection](https://huggingface.co/shuoyang-zheng/jaspers-rave-models) and look in `neural_tilde_coreml`. Download the matching files below and put both beside the main patch. The model is distributed separately.
+1. Extract [Voice-Box-1.0.0.zip](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip). Keep the three Max patches, `vbs432-analysis.js`, `Samples` and both GTSinger files together.
+2. Install [Max 9](https://cycling74.com/products/max-9) with [Ableton DSP for Max](https://docs.cycling74.com/userguide/abl/), [FluCoMa](https://learn.flucoma.org/), [Data Knot](https://github.com/rconstanzo/data-knot) and [neural_tilde](https://github.com/jasper-zheng/neural_tilde/releases). Restart Max after installing the packages.
+3. Open `Voice Box MAIN PATCH.maxpat` in Max. The patch opens in Presentation Mode. Use headphones and start with the output volume low.
 
-   - `gtsinger_b2048_r44100_z16_noncausal.pte`
-   - `gtsinger_b2048_r44100_z16_noncausal.json`
+The standard **Code → Download ZIP** and a Git clone contain the source files only. For either of those, copy both files below from the complete download into the folder containing the main patch before opening Max.
 
-4. Open `Voice Box MAIN PATCH.maxpat`. The patch opens in Presentation Mode. Use headphones and start with the output volume low.
+- `gtsinger_b2048_r44100_z16_noncausal.pte`
+- `gtsinger_b2048_r44100_z16_noncausal.json`
 
 ### Audio setup
 
@@ -85,4 +87,4 @@ The seven files in sample slot order are `drone-1.wav`, `drone-2.wav`, `drone-sw
 
 © 2026 Nadezhda Khalid. All rights reserved in the original Voice Box code, recordings, photographs and documentation. Please contact the author for permission to reuse this material.
 
-Third-party software, models, datasets and designs remain subject to their respective licences. The GTSinger model is available separately from its author.
+Third-party software, models, datasets and designs remain subject to their respective licences. The [GTSinger RAVE model](https://huggingface.co/shuoyang-zheng/jaspers-rave-models) and its matching Core ML metadata are included unchanged in the complete download. © 2025 Shuoyang Jasper Zheng, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The model is for non-commercial use. Obtain consent before generating anyone’s singing voice.
