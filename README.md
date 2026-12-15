@@ -54,13 +54,6 @@ Strudel sends 96 pulses per cycle, which Max counts as four beats of 24 pulses e
 
 [Strudel MIDI documentation](https://strudel.cc/learn/input-output/)
 
-## Troubleshooting
-
-- **The map stays blank.** Check the input meter, microphone routing and threshold. Try **Test noise** at low output volume to check capture independently of the microphone.
-- **The map has points but the fragments are silent.** Check **Play**, move the circle over a point, select **Free** and move the blend fully left.
-- **The neural layer is silent.** Check the Max Console for errors from `neural.live~`. Confirm that both Core ML files are beside the main patch, then reopen it.
-- **The samples are silent.** Check **Sample Volume**, enable the sample layer and stay over fragments for five seconds. Keep all seven WAV files directly inside `Samples/`.
-
 ## Project files
 
 | File | Purpose |
