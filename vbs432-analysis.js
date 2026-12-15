@@ -1,3 +1,4 @@
+// Coordinates recording and FluCoMa analysis for each new timbre map.
 // Outlets: capture and analysis, dataset, slice timings, map ready.
 autowatch = 1;
 inlets = 1;
