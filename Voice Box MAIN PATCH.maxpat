@@ -9,6 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
+        "description": "Coordinates live vocal capture, touch controls, repeat timing and the output mix.",
         "rect": [ 34.0, 99.0, 1402.0, 745.0 ],
         "openinpresentation": 1,
         "default_fontsize": 13.0,
