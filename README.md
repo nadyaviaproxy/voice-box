@@ -7,7 +7,7 @@ Sample bank tuned to A4 = 432 Hz
 **[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)**<br>
 Includes the patch, samples and the GTSinger model by [Shuoyang Jasper Zheng](https://huggingface.co/shuoyang-zheng/jaspers-rave-models)
 
-Voice Box is a digital musical instrument that records live vocals and lets the performer play back fragments of each phrase by touch. Finger position on the touch panel determines which fragments play, and pressure controls how quickly they repeat.
+Voice Box is a digital musical instrument that records live vocals and lets the performer play back fragments of each phrase using a resistive touch panel and two SoftPot linear membrane potentiometers.
 
 ![Voice Box with its clear acrylic enclosure, resistive touch panel, two SoftPot strips and key switches](docs/finished-box-overview.jpg)
 
@@ -21,9 +21,9 @@ A slider blends the recorded fragments with versions reconstructed by the GTSing
 
 This version uses Max 9 on macOS and the Core ML build of the neural model. The [neural_tilde installation notes](https://github.com/jasper-zheng/neural_tilde) specify macOS 15 or later for Core ML.
 
-1. Extract [Voice-Box-1.0.0.zip](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip). Keep the three Max patches, `vbs432-analysis.js`, `Samples` and both GTSinger files together.
+1. Extract [Voice-Box-1.0.0.zip](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip).
 2. Install [Max 9](https://cycling74.com/products/max-9) with [Ableton DSP for Max](https://docs.cycling74.com/userguide/abl/), [FluCoMa](https://learn.flucoma.org/), [Data Knot](https://github.com/rconstanzo/data-knot) and [neural_tilde](https://github.com/jasper-zheng/neural_tilde/releases). Restart Max after installing the packages.
-3. Open `Voice Box MAIN PATCH.maxpat` in Max. The patch opens in Presentation Mode. Use headphones and start with the output volume low.
+3. Open `Voice Box MAIN PATCH.maxpat` in Max. The patch opens in Presentation Mode. Use headphones to avoid a feedback loop.
 
 The standard **Code → Download ZIP** and a Git clone contain the source files only. For either of those, copy both files below from the complete download into the folder containing the main patch before opening Max.
 
