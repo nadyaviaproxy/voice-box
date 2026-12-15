@@ -4,7 +4,8 @@
 Nadezhda Khalid, IDMT 2026  
 Sample bank tuned to A4 = 432 Hz
 
-**[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)** · Includes the patch, seven vocal samples and the GTSinger model.
+**[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)**<br>
+Includes the patch, samples and the GTSinger model by [Shuoyang Jasper Zheng](https://huggingface.co/shuoyang-zheng/jaspers-rave-models)
 
 When I live code, I usually choose and edit recordings of my voice before a set. I made Voice Box so I could improvise the singing too. I can sing a phrase, pick out a vowel with my fingertip and play it as a rhythm whilst I sing the next line.
 
