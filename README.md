@@ -88,4 +88,4 @@ The seven files in sample slot order are `drone-1.wav`, `drone-2.wav`, `drone-sw
 
 © 2026 Nadezhda Khalid. All rights reserved in the original Voice Box code, recordings, photographs and documentation. Please contact the author for permission to reuse this material.
 
-Third-party software, models, datasets and designs remain subject to their respective licences. The [GTSinger RAVE model](https://huggingface.co/shuoyang-zheng/jaspers-rave-models) and its matching Core ML metadata are included unchanged in the complete download. © 2025 Shuoyang Jasper Zheng, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The model is for non-commercial use. Obtain consent before generating anyone’s singing voice.
+Third-party software, models, datasets and designs remain subject to their respective licences. The [GTSinger RAVE model](https://huggingface.co/shuoyang-zheng/jaspers-rave-models) and its matching Core ML metadata are included unchanged in the complete download. © 2025 Shuoyang Jasper Zheng, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The model is for non-commercial use.
