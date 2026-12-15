@@ -1,7 +1,7 @@
 # Voice Box
 
-**A touch-controlled instrument for live vocals**  
-Nadezhda Khalid, IDMT 2026  
+**A touch-controlled instrument for live vocals**<br>
+Nadezhda Khalid, IDMT 2026<br>
 Sample bank tuned to A4 = 432 Hz
 
 **[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)**<br>

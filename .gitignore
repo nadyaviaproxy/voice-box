@@ -3,6 +3,5 @@
 __pycache__/
 *.pyc
 *.maxpat~
-# Model files are distributed with the complete release.
 *.pte
 /gtsinger_b2048_r44100_z16_noncausal.json
