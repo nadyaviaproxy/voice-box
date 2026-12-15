@@ -9,7 +9,6 @@ Includes the patch, samples and the GTSinger model by [Shuoyang Jasper Zheng](ht
 
 Voice Box is a digital musical instrument that records live vocals and lets the performer play back fragments of each phrase using a resistive touch panel and two SoftPot linear membrane potentiometers.
 
-
 ![Voice Box with its clear acrylic enclosure, resistive touch panel, two SoftPot strips and key switches](docs/finished-box-overview.jpg)
 
 ## How it works
