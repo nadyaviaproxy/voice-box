@@ -9,6 +9,7 @@
       "modernui": 1
     },
     "classnamespace": "box",
+    "description": "Plays the prepared vocal samples using dk.concatplayer~.",
     "rect": [
       80,
       80,
