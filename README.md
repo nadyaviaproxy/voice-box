@@ -7,15 +7,15 @@ Sample bank tuned to A4 = 432 Hz
 **[Download Voice Box for Max 9 on macOS](https://github.com/nadyaviaproxy/voice-box/releases/download/v1.0.0/Voice-Box-1.0.0.zip)**<br>
 Includes the patch, samples and the GTSinger model by [Shuoyang Jasper Zheng](https://huggingface.co/shuoyang-zheng/jaspers-rave-models)
 
-When I live code, I usually choose and edit recordings of my voice before a set. I made Voice Box so I could improvise the singing too. I can sing a phrase, pick out a vowel with my fingertip and play it as a rhythm whilst I sing the next line.
+Voice Box is a digital musical instrument that records live vocals and lets the performer play back fragments of each phrase by touch. Finger position on the touch panel determines which fragments play, and pressure controls how quickly they repeat.
 
 ![Voice Box with its clear acrylic enclosure, resistive touch panel, two SoftPot strips and key switches](docs/finished-box-overview.jpg)
 
 ## How it works
 
-Max alternates between two recording buffers so I can keep playing one phrase whilst the next is analysed. FluCoMa slices the recording and places each fragment on a map according to its brightness and how tonal or noise-like it sounds. A breath and a consonant can end up next to each other even if they occurred at opposite ends of the phrase.
+Max alternates between two recording buffers so that one phrase remains playable while the next is analysed. FluCoMa splits each phrase into fragments and measures their spectral centroid (brightness) and spectral flatness (how tonal or noise-like they sound). The patch uses these measurements to group fragments by timbre on a two-dimensional map.
 
-I can blend the fragments with a neural reconstruction of the same sounds or bring in seven samples made from earlier vocal recordings. The 432 Hz tuning reference applies to those samples. The microphone signal and neural model keep their original pitch.
+A slider blends the recorded fragments with versions reconstructed by the GTSinger model. The patch also plays seven samples made from earlier vocal recordings. The A4 = 432 Hz tuning reference applies only to these samples and leaves the pitch of the microphone signal and neural output unchanged.
 
 ## Set up the patch
 
